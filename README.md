@@ -1,11 +1,11 @@
-# discourse-robot-theme-components
+# discourse-robot-theme-components (indeks)
 
-Theme komponente za forum.robot.ba (Robot General Trading), u zasebnim folderima:
+Komponente za forum.robot.ba žive u zasebnim repoima (Discourse uvozi komponentu samo kad je `about.json` u korijenu repoa):
 
-| Folder | Forum ID | Šta radi |
+| Repo | Forum ID | Šta radi |
 |---|---|---|
-| [`karton-naloga/`](karton-naloga) | 57 | Kompaktna tabela za kartone naloga (odbijenice, kategorija 183) |
-| [`blazor-nalog-link/`](blazor-nalog-link) | 58 | Klik na link naloga u postu šalje nalog u već otvoren Blazor (CORS POST + SignalR) umjesto novog taba |
+| [discourse-theme-karton-naloga](https://github.com/adopilot/discourse-theme-karton-naloga) | 59 | Kompaktna tabela za kartone naloga (odbijenice, kategorija 183) |
+| [discourse-theme-blazor-nalog-link](https://github.com/adopilot/discourse-theme-blazor-nalog-link) | 60 | Klik na link naloga u postu šalje nalog u već otvoren Blazor (CORS POST + SignalR) umjesto novog taba |
 
-Repo je javan. U njemu nema lozinki, ključeva ni podataka; Blazor kod je u privatnom repou `adopilot/blazor`.
-Povratak za bilo koju komponentu: isključiti ili obrisati je u Admin → Appearance → Components.
+Ažuriranje: promjena u repou → Admin → Appearance → Components → komponenta → "Check for updates" → Update.
+Povratak: isključiti ili obrisati komponentu. Repoi su javni i bez tajni; Blazor kod je u privatnom `adopilot/blazor`.
